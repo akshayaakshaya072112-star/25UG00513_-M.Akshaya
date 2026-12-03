@@ -1,0 +1,31 @@
+LINK PREDICTION PROJECT
+
+1. Graph Construction:
+The dataset contains 327 students and 5818 edges.
+The graph is undirected and is stored using adjacency
+lists. Sets are used to store the neighbors of each
+student. Edge weights are ignored.
+
+2. Missing Edges:
+All possible pairs of students are checked.
+Existing connections are ignored, and nonexistent
+connections are stored as missing edges.
+
+3. Jaccard Coefficient:
+For every missing edge, the common neighbors and
+the union of neighbors are calculated.
+The Jaccard score is calculated by dividing the
+number of common neighbors by the total number
+of unique neighbors.
+
+4. Katz Score:
+Katz scores are calculated for missing edges by
+counting walks of lengths 2 to 6.
+Each count is multiplied by beta raised to the
+corresponding length, where beta = 0.1.
+All contributions are added to obtain the final score.
+
+5. Output:
+The predictions are sorted in descending order
+of their scores.
+The results are saved in Jaccard.txt and Katz.txt.

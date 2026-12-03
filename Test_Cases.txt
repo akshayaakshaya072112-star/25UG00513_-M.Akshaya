@@ -1,0 +1,100 @@
+TEST CASE 1: Dataset Loading
+
+Input:
+contact-high-school-proj-graph.txt
+
+Expected Output:
+Dataset loaded successfully
+Total edges: 5818
+Total students: 327
+
+Actual Output:
+Dataset loaded successfully
+Total edges: 5818
+Total students: 327
+
+Result: PASS
+TEST CASE 2: Adjacency List Construction
+
+Input:
+contact-high-school-proj-graph.txt
+
+Expected Output:
+Graph contains 327 students.
+Graph is undirected.
+Each student's neighbors are stored in an adjacency list.
+Duplicate connections are avoided.
+
+Actual Output:
+Graph contains 327 students.
+Adjacency lists are created successfully.
+Connections are stored in sets.
+
+Result: PASS
+TEST CASE 3: Missing Edges Identification
+
+Input:
+Graph with 327 students and 5818 existing edges.
+
+Expected Output:
+Total missing edges: 47483
+
+Actual Output:
+Total missing edges: 47483
+
+Result: PASS
+TEST CASE 4: Jaccard Score Calculation
+
+Input:
+Missing edges and adjacency lists.
+
+Expected Output:
+Jaccard scores are calculated for all
+47483 missing edges.
+Scores are sorted in descending order.
+
+Actual Output:
+Total Jaccard predictions: 47483
+
+Top prediction:
+Students (276, 291)
+Jaccard Score: 0.6667
+
+Result: PASS
+TEST CASE 5: Katz Score Calculation
+
+Input:
+Missing edges and adjacency lists.
+Beta = 0.1
+Path lengths = 2 to 6
+
+Expected Output:
+Katz scores are calculated for all
+47483 missing edges.
+Scores are sorted in descending order.
+
+Actual Output:
+Total Katz predictions: 47483
+
+Top prediction:
+Students (285, 303)
+Katz Score: 95.318235
+
+Result: PASS
+TEST CASE 6: Output Files Verification
+
+Input:
+Generated Jaccard.txt and Katz.txt files.
+
+Expected Output:
+Jaccard.txt should contain 47483 predictions.
+Katz.txt should contain 47483 predictions.
+Both files should be generated successfully.
+
+Actual Output:
+Jaccard predictions: 47483
+Katz predictions: 47483
+
+Both files contain results.
+
+Result: PASS
